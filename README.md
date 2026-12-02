@@ -3,10 +3,13 @@
 ## Introduction
 
 What is Aureon?
-Aureon is a easily portable multipurpose keychain, it's current main goal is to make a UV index sensor from the LTR390 sensor, and then display it onto my phone screen and the separetly attached Oled Screen display. It is powered mainly through the a 3.7V lithium battery so its completely rechargable as well, this will all be on a custom pcb with its own custom footprint and schemetic. In the later versions I'm planning to add more other cool features too.
+Aureon is a easily portable multipurpose keychain, it's current main goal is to make a UV index sensor from the LTR390 sensor, and the display it onto my phone screen as well as the separetly attatched Oled Screen Display. It is powered mainly through a 3.7v lithium battery, so it is completely rechargable as well. All this will be on a custom pcb (likely surface mount device method) with its own custom footprints and schemetics, and also the exterior design of the keychain will also be designed in Onshape cad software.
 
 Why Aureon?
-I constantly get tanning and skin issues from staying in high UV for long, and since I live in a area where the temperature are normally around 30 degrees. I mainly picked it because with this specially designed keychain pcb I'll likely reduce the skin issues by a ton and also because it's just so fun making my first pcb and schemetics and then assembling it all up.
+I constantly get tanning and skin issues from staying in high UV areas for long periods of time, and since I live in a area with temperatures normally crossing 30 degrees celsius, I'm highly exposed to very high levels of UV. The main reason I decided to make this special UV keychain first is because I'll likely end up reducing the skin issues by a ton, and other than all that scientific knowledge I picked it because it's gonna be pretty mad fun, I'll finally build my first ever schemetics, footprints, pcbs, and also learn how to solder and surface mount along the way, how to use onshape like a real engineer and design the keychain's exterior and finally assembling it all uppp.
+
+Future Plans?
+In the future I'm planning to add more features to the same keychain, like possibly adding other sensors.
 
 
 ## Components (currently)
