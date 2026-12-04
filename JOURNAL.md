@@ -29,7 +29,8 @@ At first it didn't work at all with c3, so I decided to check with arduino and i
 
 For the coding part I copied the exact code I used for the arduino uno and it worked perfectly fine. I did had to download some esp libraries and boards to work with (which genuinely took forever!!)
 
-![02.12.2026](Images/02.12.2026.png)
+![02.12.2026(1)](Images/02.12.2026(1).jpg)
+![02.12.2026(2)](Images/02.12.2026(2).jpg)
 
 **Total Time spent today: 3 hours**
 *Lapse: https://lapse.hackclub.com/timelapse/-Lw8BDUpXNmt*
