@@ -1,6 +1,6 @@
 ---
-title: "Aureon"
-github: 
+Project: "Aureon"
+Github: https://github.com/Raphiee05/Aureon
 ---
 
 ## 30.11.2026 - Corrected the Schemetic
@@ -36,6 +36,7 @@ For the coding part I copied the exact code I used for the arduino uno and it wo
 *Lapse: https://lapse.hackclub.com/timelapse/-Lw8BDUpXNmt*
 *Lapse 2: https://lapse.hackclub.com/timelapse/NTTqx1G1l15O*
 
+-----------------------------------------------------------------------------------------------------------------------------------------
 
 ## Friday 4th December: Creating Footprints
 
@@ -55,3 +56,6 @@ For the final part the 3.7v LiPo Battery, I had to do a lot of digging because f
 
 **Total Time spent Today: 2 hours**
 *Lapse: https://lapse.hackclub.com/timelapse/honFmTa7w2Ej*
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
