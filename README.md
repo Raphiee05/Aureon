@@ -23,13 +23,8 @@ In the future I'm planning to add more features to the same keychain, like possi
 
 ## Circuit Schematic
 
-![Aureon Schematic](Images/schematic.png)
+![Aureon Schematic](Images/Schemetics/Schemetic(New).png)
 Current schemetic involves the 5 main components listed above, powered through mainly 3.3V of current, and connected to I2C bus lines to communicate between each other easily.
-
-
-## Real life building
-![Prototyping](Images/prototyping.png)
-Built a real life prototype with a arduino uno r3 and the adafruit ltr390 sensor.
 
 
 ## Wesbites/Apps Used (Currently)

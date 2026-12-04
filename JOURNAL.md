@@ -32,6 +32,26 @@ For the coding part I copied the exact code I used for the arduino uno and it wo
 ![02.12.2026(1)](Images/02.12.2026(1).jpg)
 ![02.12.2026(2)](Images/02.12.2026(2).jpg)
 
-**Total Time spent today: 3 hours**
+**Total Time spent Today: 3 hours**
 *Lapse: https://lapse.hackclub.com/timelapse/-Lw8BDUpXNmt*
 *Lapse 2: https://lapse.hackclub.com/timelapse/NTTqx1G1l15O*
+
+
+## Friday 4th December: Creating Footprints
+
+Today's plan was to create footprints for all the components placed until now.
+
+First I tried for the footprint of the esp32c3 which after a bit of digging in the official docs I found out the link to it and downloaded it, and then decided out of the three options (smd, tht, or both) which one to choose, and ended going for the smd one since its pretty easy and requires a hot air gun while attaching which I already have and is much easier than soldering.
+
+For the next one the Adafruit LTR390 I checked again and again in the official docs, searched google, and even asked ai but found no 
+official link to it, so I decided to make my own using the KiCad Footprint editor and using a bit of help from ai, youtube tutorials, and schemetics I made the footprint (img of the footprint attachted below).
+
+For the Slide Switch and 0.96 inch Oled Screen Display, I got it rather easily by just searching it up in snapeda and downloading from there.
+
+For the final part the 3.7v LiPo Battery, I had to do a lot of digging because first I needed to decide which type of lipo 3.7v i shd choose, and after settling on one choice, I tried to find the footprint in snapeda but unfortunately couldn't, after taking assist from ai, I realized that there was a pre-existing footprint by default in kicad and automatically used that one.
+
+![04.12.2026(Schemetic)](Images/04.12.2026(Schemetic).png)
+![04.12.2026(Footprint)](Images/04.12.2026(Footprint).png)
+
+**Total Time spent Today: 2 hours**
+*Lapse: https://lapse.hackclub.com/timelapse/honFmTa7w2Ej*
