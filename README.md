@@ -45,11 +45,17 @@ Built a real life prototype with a arduino uno r3 and the adafruit ltr390 sensor
 
 |          Material          | Quantity | Cost(Converted to Euros) |
 
+
 | Seeed Studio XIAO ESP32-C3 |     1    |            12€           |
+
 |  Adafruit LTR390 UV Sensor |     1    |           13.50€         |
+
 |   0.96-inch OLED Display   |     1    |             6€           |
+
 |     3.7V LiPo Battery      |     4    |            14€           |
+
 |       Slide Switch         |     1    |           0.80€          |
+
 |           Total            |     1    |          ~46.5€          |
 
 (Pcb manufacturing cost and enclose not included)
