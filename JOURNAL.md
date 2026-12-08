@@ -59,3 +59,17 @@ For the final part the 3.7v LiPo Battery, I had to do a lot of digging because f
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
+## Saturday 5th December: Making PCB
+
+Today's plan was to finally create a PCB from the schemetics and footprints I have made.
+
+First I selected the manufactuerer I wanted (I choose JLCPCB), then I tried to put the schemetic in the PCB's Design, but unfortuanetly got a list of 6 errors and 17 warnings. First error I found was that the LTR390's schemetic did not have the pins numbered, next one was that I had put PH_S3B footprint for the connector, but I had to put PH_S2B, next was that the pins 17-22 in the esp32c3 were missing so added them, next and the final one I fixed the s1,2,3,4 holes in the footprint. And after all that I updated the schemetic.
+
+After that I started making the pcb and first tried out different shapes but eventually landed on the classic rectangle, and then I routed the connections, I also ran into a bunch of minor problems in the way but eventually solved em.
+
+![Schemetic](Images/05.12.2026(Schemetic).png)
+![PCB](Images/05.12.2026(PCB).png)
+![ESP32C3](Images/05.12.2026(ESP32C3).png)
+
+**Total Time spent Today: 2 hours**
+*Lapse: https://lapse.hackclub.com/timelapse/MTugwcosPxmo*

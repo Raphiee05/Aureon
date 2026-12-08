@@ -21,11 +21,8 @@ In the future I'm planning to add more features to the same keychain, like possi
 - Slide Switch
 
 
-## Circuit Schematic
-
-![Aureon Schematic](Images/Schemetics/Schemetic(New).png)
-Current schemetic involves the 5 main components listed above, powered through mainly 3.3V of current, and connected to I2C bus lines to communicate between each other easily.
-
+![Aureon Schematic](Images/Schemetics/Schemetic(NEW2).png)
+![Aureon PCB](Images/PCB/PCB.png)
 
 ## Wesbites/Apps Used (Currently)
 
