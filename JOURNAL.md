@@ -36,7 +36,7 @@ For the coding part I copied the exact code I used for the arduino uno and it wo
 *Lapse: https://lapse.hackclub.com/timelapse/-Lw8BDUpXNmt*
 *Lapse 2: https://lapse.hackclub.com/timelapse/NTTqx1G1l15O*
 
------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------
 
 ## Friday 4th December: Creating Footprints
 
@@ -57,7 +57,7 @@ For the final part the 3.7v LiPo Battery, I had to do a lot of digging because f
 **Total Time spent Today: 2 hours**
 *Lapse: https://lapse.hackclub.com/timelapse/honFmTa7w2Ej*
 
------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------
 
 ## Saturday 5th December: Making PCB
 
@@ -73,3 +73,18 @@ After that I started making the pcb and first tried out different shapes but eve
 
 **Total Time spent Today: 2 hours**
 *Lapse: https://lapse.hackclub.com/timelapse/MTugwcosPxmo*
+
+--------------------------------------------------------------------------------------------------------
+
+## Monday 7th December: Designing the PCB
+
+Today's plan was to change the shape of the pcb and make a cool looking design on it.
+
+First I changed the shape after a bit of thinking and seeing my options I went for a shape similar to that of batman's, not really the same one. After choosing the shape I retraced the copper traces.
+
+After that I started choosing my design on the PCB, first I thought of a iron man wallpaper, then after i tried a anime one, then tried my own custom one for which I put mask and copper on each traces and the traces, i really liked my own custom one but it caused a lot of problems and I had over 420 erros, fixing those would take a millenia thats why I scratched the idea of putting an image on the PCB and letting it be all simple connections. I was really dissapointed that I couldn't put my custom image but in the end it is what it is.
+
+![Custom_Design](Images/07.12.2026(Custom_PCB).png)
+![Custom_PCB_Display](Images/07.12.2026(PCB_Display).png)
+![Custom_PCB_Display_2](Images/07.12.2026(PCB_Display_2).png)
+![Current_PCB](Images/07.12.2026(PCB).png)

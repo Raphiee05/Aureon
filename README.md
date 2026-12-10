@@ -3,16 +3,12 @@
 ## Introduction
 
 What is Aureon?
-Aureon is a easily portable multipurpose keychain, it's current main goal is to make a UV index sensor from the LTR390 sensor, and the display it onto my phone screen as well as the separetly attatched Oled Screen Display. It is powered mainly through a 3.7v lithium battery, so it is completely rechargable as well. All this will be on a custom pcb (likely surface mount device method) with its own custom footprints and schemetics, and also the exterior design of the keychain will also be designed in Onshape cad software.
+Aureon is a easily portable multipurpose **Keychain**, it's current main goal is to make a **UV index sensor** from the LTR390 sensor, and the display it onto my phone screen as well as the separetly attatched Oled Screen Display. It is powered mainly through a 3.7v lithium battery, so it is completely rechargable as well.
 
 Why Aureon?
-I constantly get tanning and skin issues from staying in high UV areas for long periods of time, and since I live in a area with temperatures normally crossing 30 degrees celsius, I'm highly exposed to very high levels of UV. The main reason I decided to make this special UV keychain first is because I'll likely end up reducing the skin issues by a ton, and other than all that scientific knowledge I picked it because it's gonna be pretty mad fun, I'll finally build my first ever schemetics, footprints, pcbs, and also learn how to solder and surface mount along the way, how to use onshape like a real engineer and design the keychain's exterior and finally assembling it all uppp.
+I constantly get tanning and skin issues from staying in high UV areas for long periods of time, and since I live in a area with temperatures normally crossing 30 degrees celsius, I'm highly exposed to very high levels of UV. The main reason I decided to make this special UV keychain first is because I'll likely end up reducing the skin issues by a ton, and other than all that scientific knowledge I picked it because it's gonna be pretty mad fun.
 
-Future Plans?
-In the future I'm planning to add more features to the same keychain, like possibly adding other sensors.
-
-
-## Components (currently)
+## Components
 
 - Seeed Studio XIAO ESP32-C3
 - Adafruit LTR390 UV Sensor
@@ -21,34 +17,31 @@ In the future I'm planning to add more features to the same keychain, like possi
 - Slide Switch
 
 
-![Aureon Schematic](Images/Schemetics/Schemetic(NEW2).png)
-![Aureon PCB](Images/PCB/PCB.png)
+## Images
 
-## Wesbites/Apps Used (Currently)
+| Schemetic | PCB |
+| ![Schemetic](Images/Schemetics/Schemetic(NEW2).png) | ![PCB](Images/PCB/PCB(2).png) |
+
+## Wesbites/Apps Used
 
 - KiCad
 - Arduino IDE
 - GitHub Desktop
 - Lapse
 - Hackatime
+- SnapEda
 
 
 ## (BOM)
 
-|          Material          | Quantity | Cost(Converted to Euros) |
-
-
-| Seeed Studio XIAO ESP32-C3 |     1    |            12€           |
-
-|  Adafruit LTR390 UV Sensor |     1    |           13.50€         |
-
-|   0.96-inch OLED Display   |     1    |             6€           |
-
-|     3.7V LiPo Battery      |     4    |            14€           |
-
-|       Slide Switch         |     1    |           0.80€          |
-
-|           Total            |     1    |          ~46.5€          |
+| Material | Quantity | Cost (EURO) |
+| :--- | :---: | ---: |
+| Seeed Studio XIAO ESP32-C3 | 1 | €12.00 |
+| Adafruit LTR390 UV Sensor | 1 | €13.50 |
+| 0.96-inch OLED Display | 1 | €6.00 |
+| 3.7V LiPo Battery | 4 | €14.00 |
+| Slide Switch | 1 | €0.80 |
+| **Total** | **8** | **€46.30** |
 
 (Pcb manufacturing cost and enclose not included)
 
