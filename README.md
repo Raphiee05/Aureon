@@ -17,10 +17,16 @@ I constantly get tanning and skin issues from staying in high UV areas for long 
 - Slide Switch
 
 
-## Images
+## Schemetic
 
-| Schemetic | PCB |
-| ![Schemetic](Images/Schemetics/Schemetic(NEW2).png) | ![PCB](Images/PCB/PCB(2).png) |
+![Schemetic](Images/Schemetics/Schemetic(NEW2).png)
+
+
+## PCB
+
+![PCB](Images/PCB/PCB(2).png)
+![PCB-3D](Images/PCB/PCB-3D.png)
+![PCB-3D(2)](Images/PCB/PCB-3D(2).png)
 
 ## Wesbites/Apps Used
 
