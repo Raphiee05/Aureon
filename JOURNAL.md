@@ -78,3 +78,24 @@ After that I started choosing my design on the PCB, first I thought of a iron ma
 ![Current_PCB](Images/07.12.2026(PCB).png)
 
 *Lapse: https://lapse.hackclub.com/timelapse/0GGhG5uk5OIW*
+
+--------------------------------------------------------------------------------------------------------
+
+## Sunday 13th December: Updating the Code
+
+Today's plan was to write the basic code for the oled screen and the later update it to the previously existing code
+
+First I wrote the code for the oled screen in wokwi.com and along it connected the esp32c3 to the oled screen virtually in wokwi, I successfully made a custom display screen for UV index in the oled (attached below).
+
+Then I took the previously made code in the previous lapse sessions, and then I updated it according to each other.
+
+![Coded_Oled_Display](Images/13.12.2026(Coded_Oled_Display).png)
+![Connections_Virtually](Images/13.12.2026(Connections(Wokwi)).png)
+
+[Arduino_Firmware](Firmware/Aureon.ino)
+
+**Total Time spent Today: 3 hours**
+
+*Lapse: https://lapse.hackclub.com/timelapse/I0jlpLJfnuQR*
+
+--------------------------------------------------------------------------------------------------------
