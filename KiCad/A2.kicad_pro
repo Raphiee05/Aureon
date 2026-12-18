@@ -217,6 +217,7 @@
         0.15,
         0.2,
         0.4,
+        0.5,
         0.6
       ],
       "tuning_pattern_settings": {
@@ -690,7 +691,7 @@
         "uuid": "b7b348c6-e1cd-47fa-b347-6a187b8d5d52"
       }
     ],
-    "used_designators": "#PWR1-10,BT1,J1,S1,U1-4",
+    "used_designators": "#PWR1-12,BT1,C1,J1,R1-2,S1,SW1,U1-4",
     "variants": []
   },
   "sheets": [

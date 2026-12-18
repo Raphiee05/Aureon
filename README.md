@@ -49,9 +49,9 @@ I constantly get tanning and skin issues from staying in high UV areas for long 
 | Slide Switch | 1 | €0.80 |
 | TTP223 | 1 | €3.80 |
 | EVQ-9P701P | 5 | €1.40 |
-| 200kΩ 0805 Resistor | 10 | €0.33 |
+| 200kΩ 0805 Resistor | 10 | €0.25 |
 | 100nF 0805 Capacitor | 10 | €0.75 |
-| **Total** | **8** | **€46.30** |
+| **Total** | **34** | **€52.50** |
 
 (Pcb manufacturing cost and enclosure not included)
 
