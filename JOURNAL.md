@@ -18,7 +18,7 @@ For the coding part I copied the exact code I used for the arduino uno and it wo
 
 **Total Time spent Today: 3 hours**
 
-*Lapse: https://lapse.hackclub.com/timelapse/-Lw8BDUpXNmt*
+*Lapse 1: https://lapse.hackclub.com/timelapse/-Lw8BDUpXNmt*
 
 *Lapse 2: https://lapse.hackclub.com/timelapse/NTTqx1G1l15O*
 
@@ -31,13 +31,13 @@ Today's plan was to create footprints for all the components placed until now.
 First I tried for the footprint of the esp32c3 which after a bit of digging in the official docs I found out the link to it and downloaded it, and then decided out of the three options (smd, tht, or both) which one to choose, and ended going for the smd one since its pretty easy and requires a hot air gun while attaching which I already have and is much easier than soldering.
 
 For the next one the Adafruit LTR390 I checked again and again in the official docs, searched google, and even asked ai but found no 
-official link to it, so I decided to make my own using the KiCad Footprint editor and using a bit of help from ai, youtube tutorials, and schemetics I made the footprint (img of the footprint attachted below).
+official link to it, so I decided to make my own using the KiCad Footprint editor and using a bit of help from ai, youtube tutorials, and schematics I made the footprint (img of the footprint attachted below).
 
 For the Slide Switch and 0.96 inch Oled Screen Display, I got it rather easily by just searching it up in snapeda and downloading from there.
 
 For the final part the 3.7v LiPo Battery, I had to do a lot of digging because first I needed to decide which type of lipo 3.7v i shd choose, and after settling on one choice, I tried to find the footprint in snapeda but unfortunately couldn't, after taking assist from ai, I realized that there was a pre-existing footprint by default in kicad and automatically used that one.
 
-![04.12.2026(Schemetic)](Images/04.12.2026(Schemetic).png)
+![04.12.2026(Schemaaaaatic)](Images/04.12.2026(Schemetic).png)
 ![04.12.2026(Footprint)](Images/04.12.2026(Footprint).png)
 
 **Total Time spent Today: 2 hours**
@@ -48,13 +48,13 @@ For the final part the 3.7v LiPo Battery, I had to do a lot of digging because f
 
 ## Saturday 5th December: Making PCB
 
-Today's plan was to finally create a PCB from the schemetics and footprints I have made.
+Today's plan was to finally create a PCB from the schematics and footprints I have made.
 
-First I selected the manufactuerer I wanted (I choose JLCPCB), then I tried to put the schemetic in the PCB's Design, but unfortuanetly got a list of 6 errors and 17 warnings. First error I found was that the LTR390's schemetic did not have the pins numbered, next one was that I had put PH_S3B footprint for the connector, but I had to put PH_S2B, next was that the pins 17-22 in the esp32c3 were missing so added them, next and the final one I fixed the s1,2,3,4 holes in the footprint. And after all that I updated the schemetic.
+First I selected the manufactuerer I wanted (I choose JLCPCB), then I tried to put the schematic in the PCB's Design, but unfortuanetly got a list of 6 errors and 17 warnings. First error I found was that the LTR390's schematic did not have the pins numbered, next one was that I had put PH_S3B footprint for the connector, but I had to put PH_S2B, next was that the pins 17-22 in the esp32c3 were missing so added them, next and the final one I fixed the s1,2,3,4 holes in the footprint. And after all that I updated the schematic.
 
 After that I started making the pcb and first tried out different shapes but eventually landed on the classic rectangle, and then I routed the connections, I also ran into a bunch of minor problems in the way but eventually solved em.
 
-![Schemetic](Images/05.12.2026(Schemetic).png)
+![Schematic](Images/05.12.2026(Schemetic).png)
 ![PCB](Images/05.12.2026(PCB).png)
 ![ESP32C3](Images/05.12.2026(ESP32C3).png)
 
@@ -97,5 +97,30 @@ Then I took the previously made code in the previous lapse sessions, and then I 
 **Total Time spent Today: 3 hours**
 
 *Lapse: https://lapse.hackclub.com/timelapse/I0jlpLJfnuQR*
+
+--------------------------------------------------------------------------------------------------------
+
+## Friday 18th December: Adding New Components
+
+Today's plan was to install new components into Aureon from which I'll be able to access the Aureon.
+
+For the first component I added the TTP223 Touch Sensor, the plan was that the Aureon should only start when someone touches that spot of the sensor, this could help save a lot of battery power. I also made a custom footprint for the TTP223 sicne there were none available.
+
+The next component added was the EVQ-9P701P Side-Actuated Switch, the plan was to make a button on the side of the pcb also incase the touch sensor ever fails, the image of the design i thought is added below.
+
+I had also updated the schematic and the pcb according to the new components and changed the schemetic's wires for the resistors too.
+
+![EVQ_Diagram](Images/18.12.2026/Rough_Diagram.png)
+![TTP223_Footprint](Images/18.12.2026/TTP223_Footprint.png)
+![Schematic](Images/18.12.2026/18.12.2026(Schemetic).png)
+![PCB](Images/18.12.2026/18.12.2026(PCB).png)
+![PCB-3D](Images/18.12.2026/18.12.2026(PCB-3D).png)
+![PCB-3D(2)](Images/18.12.2026/18.12.2026(PCB-3D(2)).png)
+
+**Total Time spent Today: 3 hours**
+
+*Lapse 1: https://lapse.hackclub.com/timelapse/OWOJZmbgRrU8*
+
+*Lapse 2: https://lapse.hackclub.com/timelapse/VpKewjhWmZAx*
 
 --------------------------------------------------------------------------------------------------------
