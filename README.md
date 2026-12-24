@@ -52,7 +52,7 @@ I constantly get tanning and skin issues from staying in high UV areas for long 
 | 200kΩ 0805 Resistor | 10 | €0.025 | €0.25 |
 | 100nF 0805 Capacitor | 10 | €0.075 | €0.75 |
 | JST-PH 2-PIN Connector | 1 | €0.35 | €0.35 |
-| **Total** | **34** | :---: | **€52.85** |
+| **Total** | **34** |  | **€52.85** |
 
 (Pcb manufacturing cost and enclosure not included)
 
