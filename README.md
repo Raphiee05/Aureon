@@ -41,7 +41,7 @@ I constantly get tanning and skin issues from staying in high UV areas for long 
 ## (BOM)
 
 | Material | Quantity | Unit Cost (€) | Total Cost (€) |
-| :---: | :---: | :---: | :---: |
+| :--- | :---: | :---: | :---: |
 | Seeed Studio XIAO ESP32-C3 | 1 | €12.00 | €12.00 |
 | Adafruit LTR390 UV Sensor | 1 | €13.50 | €13.50 |
 | 0.96-inch OLED Display | 1 | €6.00 | €6.00 |
