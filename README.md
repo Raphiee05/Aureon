@@ -40,18 +40,19 @@ I constantly get tanning and skin issues from staying in high UV areas for long 
 
 ## (BOM)
 
-| Material | Quantity | Cost (EURO) |
-| :--- | :---: | ---: |
-| Seeed Studio XIAO ESP32-C3 | 1 | €12.00 |
-| Adafruit LTR390 UV Sensor | 1 | €13.50 |
-| 0.96-inch OLED Display | 1 | €6.00 |
-| 3.7V LiPo Battery | 4 | €14.00 |
-| Slide Switch | 1 | €0.80 |
-| TTP223 | 1 | €3.80 |
-| EVQ-9P701P | 5 | €1.40 |
-| 200kΩ 0805 Resistor | 10 | €0.25 |
-| 100nF 0805 Capacitor | 10 | €0.75 |
-| **Total** | **34** | **€52.50** |
+| Material | Quantity | Unit Cost (€) | Total Cost (€) |
+| :--- | :---: | :---: | ---: |
+| Seeed Studio XIAO ESP32-C3 | 1 | €12.00 | €12.00 |
+| Adafruit LTR390 UV Sensor | 1 | €13.50 | €13.50 |
+| 0.96-inch OLED Display | 1 | €6.00 | €6.00 |
+| 3.7V LiPo Battery | 4 | €3.50 | €14.00 |
+| Slide Switch | 1 | €0.80 | €0.80 |
+| TTP223 | 1 | €3.80 | €3.80 |
+| EVQ-9P701P | 5 | €0.28 | €1.40 |
+| 200kΩ 0805 Resistor | 10 | €0.025 | €0.25 |
+| 100nF 0805 Capacitor | 10 | €0.075 | €0.75 |
+| JST-PH 2-PIN Connector | 1 | €0.35 | €0.35 |
+| **Total** | **34** | :---: | **€52.85** |
 
 (Pcb manufacturing cost and enclosure not included)
 
